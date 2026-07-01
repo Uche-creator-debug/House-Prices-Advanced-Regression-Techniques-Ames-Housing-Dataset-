@@ -48,7 +48,29 @@ The project workflow is structured as follows:
     *   Evaluated its performance (MAE, RMSE, R2) on the unseen test set.
     *   **Residual Plot:** Visualized residuals to check for homoscedasticity and unbiased predictions.
     *   **Actual vs. Predicted Plot:** Compared actual vs. predicted values to assess the model's predictive power.
+---
 
+# 📈 Model Evaluation
+
+The final model demonstrated excellent predictive performance.
+
+### Actual vs Predicted
+
+![Actual vs Predicted](images/actual_vs_predicted.png)
+
+---
+
+### Residual Analysis
+
+![Residual Plot](images/residual_plot.png)
+
+---
+
+### SHAP Summary Plot
+
+![SHAP Summary](images/shap_summary.png)
+
+---
 6.  **Model Interpretation (SHAP):**
     *   Used SHAP (SHapley Additive exPlanations) to interpret the final model, generating a SHAP summary plot to understand global feature importance.
 
@@ -79,7 +101,7 @@ To run this project:
 ## Files
 *   `Ames_Housing_Data.csv`: The raw dataset.
 *   `final_model.pkl`: The saved trained Gradient Boosting model.
-*   `house_prices_prediction.ipynb`: The main Jupyter/Colab notebook containing all the code and analysis.
+*   `Ames_Housing.ipynb`: The main Jupyter/Colab notebook containing all the code and analysis.
 
 ## Conclusion
 This project successfully built and optimized a machine learning model to predict house prices, demonstrating a thorough understanding of the data science lifecycle, from comprehensive EDA to robust model evaluation and interpretation.
