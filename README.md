@@ -68,7 +68,7 @@ The final model demonstrated excellent predictive performance.
 
 ### SHAP Summary Plot
 
-![SHAP Summary](images/shap_summary.png)
+![SHAP Summary](images/shap_summary_plot.png)
 
 ---
 6.  **Model Interpretation (SHAP):**
